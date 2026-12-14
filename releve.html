@@ -1,0 +1,80 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta charset="UTF-8">
+<title>Relevé de compte</title>
+<style>
+          body  { font-family: Georgia, "Times New Roman", serif; background: #faf8f3; color: #2b2b2b; margin: 0; padding: 40px; }
+          .page { max-width: 860px; margin: 0 auto; background: #fff; border: 1px solid #ddd6c8; padding: 36px 44px; }
+          h1    { margin: 0 0 4px; font-size: 30px; letter-spacing: .5px; }
+          .rib  { font-family: Consolas, "Courier New", monospace; color: #555; }
+          dl    { display: grid; grid-template-columns: 170px 1fr; gap: 6px 12px; margin: 22px 0; }
+          dt    { color: #777; }
+          dd    { margin: 0; font-weight: bold; }
+          table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+          th    { text-align: left; padding: 10px 8px; border-bottom: 3px double #2b2b2b; font-size: 14px; }
+          td    { padding: 10px 8px; border-bottom: 1px solid #e6e0d3; }
+          .num  { text-align: right; font-family: Consolas, "Courier New", monospace; white-space: nowrap; }
+          .debit  { color: #9b2c2c; }
+          .credit { color: #276749; }
+          tr.total td { border-top: 2px solid #2b2b2b; border-bottom: none; font-weight: bold; padding-top: 14px; }
+          .net  { margin-top: 18px; text-align: right; font-size: 15px; }
+        </style>
+</head>
+<body><div class="page">
+<h1>Relevé de compte</h1>
+<div class="rib">
+            RIB :
+            0111 1222 2333 3444 4555 5666</div>
+<dl>
+<dt>Date du relevé</dt>
+<dd>2021-11-10</dd>
+<dt>Solde</dt>
+<dd>14 500,00 MAD</dd>
+<dt>Période</dt>
+<dd>du 2021-01-01 au 2021-01-30</dd>
+</dl>
+<table>
+<tr>
+<th>Date</th>
+<th>Description</th>
+<th class="num">Débit (MAD)</th>
+<th class="num">Crédit (MAD)</th>
+</tr>
+<tr>
+<td>2021-01-01</td>
+<td>Vers Espèce</td>
+<td class="num debit"></td>
+<td class="num credit">9 000,00</td>
+</tr>
+<tr>
+<td>2021-01-11</td>
+<td>Chèque Guichet</td>
+<td class="num debit">3 400,00</td>
+<td class="num credit"></td>
+</tr>
+<tr>
+<td>2021-01-15</td>
+<td>Prélèvement Assurance</td>
+<td class="num debit">120,00</td>
+<td class="num credit"></td>
+</tr>
+<tr>
+<td>2021-01-25</td>
+<td>Virement ..</td>
+<td class="num debit"></td>
+<td class="num credit">70 000,00</td>
+</tr>
+<tr class="total">
+<td colspan="2">Totaux</td>
+<td class="num debit">3 520,00</td>
+<td class="num credit">79 000,00</td>
+</tr>
+</table>
+<p class="net">2 opération(s) de débit,
+            2 opération(s) de crédit.
+            Mouvement net :
+            <b>75 480,00 MAD
+            </b></p>
+</div></body>
+</html>

@@ -1,0 +1,107 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta charset="UTF-8">
+<title>Suivi des mandats</title>
+<style>
+          body   { font-family: "Segoe UI", Roboto, Arial, sans-serif; background: #f4f1ea; color: #222; margin: 0; }
+          header { background: #0f766e; color: #fff; padding: 28px 40px; }
+          h1     { margin: 0; font-size: 32px; font-weight: 600; }
+          header p { margin: 6px 0 0; opacity: .85; }
+          main   { max-width: 980px; margin: 24px auto; padding: 0 20px; }
+          section { background: #fff; border-radius: 10px; box-shadow: 0 1px 4px rgba(0,0,0,.15); margin-bottom: 22px; overflow: hidden; }
+          h2     { margin: 0; padding: 14px 20px; background: #e1f0ee; color: #0f4f4a; font-size: 18px; }
+          table  { width: 100%; border-collapse: collapse; }
+          th, td { padding: 12px 20px; text-align: left; border-bottom: 1px solid #eee; vertical-align: top; }
+          th     { font-size: 13px; color: #667; }
+          td.montant, th.montant { text-align: right; }
+          .petit { color: #777; font-size: 13px; }
+          .badge { display: inline-block; padding: 3px 12px; border-radius: 99px; font-size: 13px; font-weight: 600; }
+          .recu     { background: #dcfce7; color: #166534; }
+          .non-recu { background: #fee2e2; color: #991b1b; }
+          .sous-total { padding: 12px 20px; text-align: right; font-weight: 600; background: #fafafa; }
+          .bilan { display: flex; gap: 16px; flex-wrap: wrap; }
+          .carte { flex: 1; min-width: 190px; background: #fff; border-left: 6px solid #0f766e; border-radius: 6px; padding: 14px 18px; box-shadow: 0 1px 4px rgba(0,0,0,.15); }
+          .carte b { display: block; font-size: 26px; margin-top: 4px; }
+          .carte.alerte { border-left-color: #dc2626; }
+        </style>
+</head>
+<body>
+<header><h1>Suivi des mandats</h1>
+<p>Rapport généré à partir du document XML</p></header><main><section><h2>
+                Mandats du
+                2007-01-01</h2>
+<table>
+<tr>
+<th>N°</th>
+<th>Expéditeur</th>
+<th>Destinataire</th>
+<th class="montant">Montant</th>
+<th>État</th>
+</tr>
+<tr>
+<td>7124536</td>
+<td>
+<strong>youssef slimani</strong><br><span class="petit">CIN A123245 | casa</span>
+</td>
+<td>
+<strong>laila hassouni</strong><br><span class="petit">CIN P98654 | fes</span>
+</td>
+<td class="montant">1000 DH</td>
+<td><span class="badge recu">reçu</span></td>
+</tr>
+<tr>
+<td>7124537</td>
+<td>
+<strong>mohamed alaoui</strong><br><span class="petit">CIN M123245 | marrakech</span>
+</td>
+<td>
+<strong>imane alaoui</strong><br><span class="petit">CIN M92654 | casa</span>
+</td>
+<td class="montant">3200 DH</td>
+<td><span class="badge non-recu">non reçu</span></td>
+</tr>
+</table>
+<div class="sous-total">
+                Sous-total du jour : 4200 DH
+                (2 mandats)
+              </div></section><section><h2>
+                Mandats du
+                2007-01-02</h2>
+<table>
+<tr>
+<th>N°</th>
+<th>Expéditeur</th>
+<th>Destinataire</th>
+<th class="montant">Montant</th>
+<th>État</th>
+</tr>
+<tr>
+<td>7124538</td>
+<td>
+<strong>slim qasmi</strong><br><span class="petit">CIN H123222 | oujda</span>
+</td>
+<td>
+<strong>hassan qasmi</strong><br><span class="petit">CIN B91154 | rabat</span>
+</td>
+<td class="montant">500 DH</td>
+<td><span class="badge recu">reçu</span></td>
+</tr>
+</table>
+<div class="sous-total">
+                Sous-total du jour : 500 DH
+                (1 mandat)
+              </div></section><div class="bilan">
+<div class="carte">Montant total<b>4700 DH</b>
+</div>
+<div class="carte">Nombre de mandats<b>3</b>
+</div>
+<div class="carte">Reçus
+              <b>2</b><span class="petit">1500 DH</span>
+</div>
+<div class="carte alerte">Non reçus
+              <b>1</b><span class="petit">3200 DH</span>
+</div>
+</div></main>
+</body>
+</html>
