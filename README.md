@@ -74,4 +74,6 @@ xmllint --noout --schema rapport.xsd rapport-xsd.xml
 <img width="715" height="365" alt="image" src="https://github.com/user-attachments/assets/a756169b-1f0e-41e5-bcb2-e6825099fb8e" />
 
 ##📸 Screenshot 1 : releve credit
+
+
 <img width="734" height="274" alt="image" src="https://github.com/user-attachments/assets/c4eef924-ae0b-412e-9221-c3c63c87b58b" />
