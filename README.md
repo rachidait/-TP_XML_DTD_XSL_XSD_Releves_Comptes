@@ -70,17 +70,8 @@ xmllint --noout --valid  rapport-dtd.xml
 xmllint --noout --schema rapport.xsd rapport-xsd.xml
 ```
 
-## 5. Feuille de style XSL vers HTML
+##📸 Screenshot 1 : Résultat HTML après Transformation XSL
+<img width="715" height="365" alt="image" src="https://github.com/user-attachments/assets/a756169b-1f0e-41e5-bcb2-e6825099fb8e" />
 
-`rapport2html.xsl` transforme `rapport-xsd.xml` en `rapport.html` :
-- les mandats sont **regroupés par date** (clé `xsl:key` et méthode de Muenchian), avec un sous-total par jour
-- une ligne par mandat (`xsl:apply-templates`), avec un seul template pour expéditeur et destinataire
-- la date `2007-1-1` est écrite `2007-01-01` (`format-number`)
-- l'état est un badge vert (`reçu`) ou rouge (`non reçu`) (`xsl:choose`)
-- un bilan final : montant total, nombre de mandats, reçus et non reçus (`sum`, `count`)
-
-Générer le HTML avec Java : `java Transfo.java` (dans le dossier du projet).
-
-## Ce que j'ai compris
-
-(à compléter avec mes propres mots)
+##📸 Screenshot 1 : releve credit
+<img width="734" height="274" alt="image" src="https://github.com/user-attachments/assets/c4eef924-ae0b-412e-9221-c3c63c87b58b" />
