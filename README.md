@@ -18,27 +18,13 @@ Un rapport contient des mandats. Chaque `mandat` a un numéro, une date, un mont
 
 ## 1. Arbre XML
 
-![Arbre XML](arbre-xml-structure.png)
-
-Version texte :
 
 ```
-rapport
-└── mandat+              (1 ou plusieurs)
-    ├── @num
-    ├── @date
-    ├── @montant
-    ├── @etat
-    ├── expediteur
-    │   ├── @cin
-    │   ├── @nom
-    │   ├── @prenom
-    │   └── @ville
-    └── destinataire
-        ├── @cin
-        ├── @nom
-        ├── @prenom
-        └── @ville
+releve [RIB]
+├── dateReleve
+├── solde
+└── operations [dateDebut, dateFin]
+    └── operation [type, date, montant, description] *
 ```
 
 ## 2. DTD
